@@ -4,10 +4,6 @@
 # Title: Visitor Heterogeneity in Recreational Ecosystem Service Valuation
 #        at the Araguaia River: Foundations for Tiered Conservation Finance
 # 
-# Authors: [Author names withheld for blind review]
-# Journal: Environmental Impact Assessment Review (Elsevier)
-# Submission Date: August 2026
-# 
 # Script Version: 2.0 (English, Bilingual Data Support)
 # Created: 2026-08-09
 # ============================================================================
